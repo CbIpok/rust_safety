@@ -3,3 +3,4 @@
 /dirgrep-rs/target/debug
 /dirgrep-cpp/build-msvc
 /dirgrep-cpp/build
+/dirgrep-cpp-safe/build-msvc
