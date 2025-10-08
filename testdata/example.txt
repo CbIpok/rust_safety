@@ -1,0 +1,4 @@
+﻿INFO startup complete
+ERROR component failed
+WARN retrying
+ERROR component failed again

@@ -1,0 +1,5 @@
+/dirgrep-cpp/build-rel
+/.idea
+/dirgrep-rs/target/debug
+/dirgrep-cpp/build-msvc
+/dirgrep-cpp/build
