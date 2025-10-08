@@ -47,7 +47,6 @@ Options parse_args(int argc, char** argv) {
 
 nlohmann::json diagnostics_to_json(const std::vector<dirgrep_safe::Diagnostic>& diagnostics) {
     nlohmann::json out = nlohmann::json::array();
-    out.reserve(diagnostics.size());
     for (const auto& diag : diagnostics) {
         nlohmann::json entry{{"severity", diag.severity == dirgrep_safe::Severity::Error ? "error" : "warning"},
                              {"message", diag.message}};
@@ -67,7 +66,6 @@ int main(int argc, char** argv) {
         auto report = dirgrep_safe::search(options.root, options.needle);
 
         nlohmann::json files = nlohmann::json::array();
-        files.reserve(report.files.size());
         for (const auto& entry : report.files) {
             files.push_back({{"path", entry.path.generic_string()},
                              {"matches", entry.matches}});
